@@ -1,0 +1,70 @@
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+    height: 40px;
+    margin: 0;padding: 0;
+    
+    
+}
+
+.ul{
+    display: flex;
+    gap: 10PX;
+   
+}
+li{
+   list-style-type: none;
+}
+li a{
+    text-decoration: none;
+    font-weight: 800;
+    color: white;
+
+
+}
+nav{
+    background-color: rgb(0, 0, 0);
+   
+    
+    
+}
+.left{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+.textme h4{
+    font-size: 15px;
+}
+.textme p{
+    font-size: 11px;
+}
+.ham{
+    display: none;
+ 
+}
+
+@media screen and (max-width: 590px){
+    .ul{
+        display: none;
+    }
+    .ham{
+        display: block;
+    }
+    .container{
+        display: flex;
+        align-items: center;
+        justify-content: space-around;
+    }
+    .right{
+        display: none;
+    }
+    
+    
+}
+
+
+
+
